@@ -1,28 +1,863 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Adithya Sireesh | Quantum Computing</title>
-    <meta name="description" content="PhD Student at the University of Edinburgh focusing on quantum error correction, fault-tolerance, and decoding." />
-    <meta name="author" content="Adithya Sireesh" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <meta property="og:title" content="Adithya Sireesh | Quantum Computing" />
-    <meta property="og:description" content="PhD Student at the University of Edinburgh focusing on quantum error correction, fault-tolerance, and decoding." />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Adithya Sireesh · Quantum computing</title>
+    <meta
+      name="description"
+      content="Third-year PhD student at the University of Edinburgh working on quantum algorithms, coding theory and verification. Papers, software, positions and recent updates."
+    />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="canonical" href="https://sireesh.io/" />
     <meta property="og:type" content="website" />
-
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Adithya Sireesh | Quantum Computing" />
-    <meta name="twitter:description" content="PhD Student at the University of Edinburgh focusing on quantum error correction, fault-tolerance, and decoding." />
-    <script type="module" crossorigin src="/assets/index-WvIhNvb1.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-NXpTkla6.css">
+    <meta property="og:title" content="Adithya Sireesh · Quantum computing" />
+    <meta property="og:description" content="Third-year PhD student at the University of Edinburgh working on quantum algorithms and classical coding theory." />
+    <meta property="og:url" content="https://sireesh.io/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="stylesheet" href="assets/cv/site.css" />
+    <script defer src="assets/cv/navigation.js"></script>
   </head>
-
-  <body>
-    <div id="root"></div>
+  <body class="index-design">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="index-page">
+      <header class="idx-head">
+        <span>Personal index</span><a href="#contact">Contact</a>
+      </header>
+      <main id="main">
+        <div class="idx-name">
+          <h1>Adithya Sireesh</h1>
+          <p class="idx-affiliation">
+            <strong>Third-year PhD student</strong>
+            <span>Quantum Software Lab</span>
+            <span>University of Edinburgh</span>
+          </p>
+        </div>
+        <p class="cv-intro">
+          Quantum algorithms (arithmetic and cryptography) and coding theory.
+        </p>
+        <aside class="cv-latest" aria-label="Latest update">
+          <span>19 Nov 2026</span>
+          <p>
+            <a href="https://arxiv.org/abs/2611.26605"
+              >Our preprint on in-place quantum arithmetic is out.</a
+            >
+          </p>
+          <a href="#updates">All updates</a>
+        </aside>
+        <nav class="cv-nav" aria-label="Portfolio sections">
+          <a href="#profile">About</a>
+          <a href="#publications">Papers</a>
+          <a href="#software">Code</a>
+          <a href="#positions">Positions</a>
+          <a href="#service">Misc</a>
+          <a href="#updates">Updates</a>
+        </nav>
+        <section id="profile" class="cv-panel" aria-labelledby="label-profile">
+          <h2 class="panel-name" id="label-profile">About</h2>
+          <div class="bio-section">
+            <h3>Research</h3>
+            <div>
+              <p>
+                I’m Adi. I’m exploring how to apply results from classical
+                coding theory to quantum computing. I also work on quantum
+                arithmetic and look for more efficient ways to construct
+                fault-tolerant quantum algorithms.
+              </p>
+              <p>
+                My PhD supervisors at Edinburgh are Alexandru Cojocaru and
+                Joschka Roffe.
+              </p>
+            </div>
+          </div>
+          <div class="bio-section">
+            <h3>How I got here</h3>
+            <div>
+              <p>
+                I studied computer science and mathematics as an undergraduate
+                at Edinburgh, then moved to London to write software for Amazon
+                Prime Video. I stayed in London for an MSc in Advanced Computing
+                at Imperial, where I worked with Tobias Haug on quantum
+                autoencoders.
+              </p>
+              <p>
+                After a research role at Inveriant, I came back to Edinburgh as
+                a research assistant. I started my PhD here in September 2024.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section
+          id="publications"
+          class="cv-panel"
+          aria-labelledby="label-publications"
+        >
+          <h2 class="panel-name" id="label-publications">Papers</h2>
+          <div class="publication-key">
+            <span><b aria-hidden="true">*</b> Equal contribution</span
+            ><span><b aria-hidden="true">†</b> Alphabetical author order</span>
+          </div>
+          <article class="idx-row">
+            <span class="idx-date">Nov 2026</span>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2611.26605"
+                  >Fast, in-place, and ancilla-free quantum algorithms for
+                  integer multiplication and inversion</a
+                >
+              </h3>
+              <p class="paper-authors">
+                D. Halpenny<sup class="credit-mark" aria-hidden="true">*</sup
+                ><span class="sr"> (equal contribution)</span>,
+                <strong>A. Sireesh</strong
+                ><sup class="credit-mark" aria-hidden="true">*</sup
+                ><span class="sr"> (equal contribution)</span> and P. Wallden
+              </p>
+              <p class="paper-description">
+                To our knowledge, these are the first quantum algorithms for
+                in-place integer multiplication and modular inversion to use both
+                a subquadratic number of gates and a sublinear number of ancilla
+                qubits. Modulo a power of two, our circuits for multiplication by
+                an odd integer and for inversion need no ancillas.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Fast, in-place, and ancilla-free quantum algorithms for
+                    integer multiplication and inversion</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    Arithmetic operations are a fundamental building block in
+                    the design of quantum algorithms, with their implementation
+                    cost expected to have a significant impact on the viability
+                    of a wide variety of quantum applications. In this work, we
+                    present novel algorithms for a number of in-place quantum
+                    arithmetic operations that are highly efficient in terms of
+                    their space and gate count overheads compared to the current
+                    state-of-the-art. We show that in-place modular
+                    multiplication of integers, modulo a power of two, can be
+                    performed with either a classical or quantum odd multiplier
+                    using <i>O</i>(<i>n</i><sup>1+ε</sup>) gates and no ancilla
+                    qubits, for any ε &gt; 0. We then show that standard
+                    in-place integer multiplication can be performed with a
+                    non-zero classical or quantum multiplier using <i>O</i>(<i
+                      >n</i
+                    ><sup>1+ε</sup>) gates for any ε &gt; 0, with no ancilla
+                    qubits required for the classical multiplier and a
+                    logarithmic number of ancilla qubits for the quantum. Using
+                    our quantum modular multiplication algorithm, we also show
+                    that in-place modular inversion, modulo a power of two, can
+                    be performed using <i>O</i>(<i>n</i><sup>1+ε</sup>) gates
+                    and no ancilla qubits, for any ε &gt; 0. To our knowledge,
+                    these are the first quantum algorithms achieving both
+                    subquadratic gate counts and sublinear ancilla counts for
+                    each of the considered in-place operations. All but one of
+                    these fast operations are optimal in terms of memory, only
+                    requiring enough space to store the output of the operation,
+                    which overwrites the input directly. We present our
+                    multiplication algorithms as consequences of a single
+                    unified theorem, which may find further application within
+                    quantum arithmetic.
+                  </p>
+                  <a href="https://arxiv.org/abs/2611.26605v1"
+                    >Abstract on arXiv · 2611.26605v1</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">arXiv preprint</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Sep 2026</span>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1103/7pj4-gcbq"
+                  >Logical accreditation: a framework for efficient
+                  certification of fault-tolerant computations</a
+                >
+              </h3>
+              <p class="paper-authors">
+                J. Mills, <strong>A. Sireesh</strong>, D. Leichtle, J. Roffe and
+                E. Kashefi
+              </p>
+              <p class="paper-description">
+                We tackle the problem of verifying encoded quantum computations.
+                Our protocol uses trap circuits with known outcomes to bound how
+                far a computation’s output distribution is from the ideal one.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Logical accreditation: a framework for efficient
+                    certification of fault-tolerant computations</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    As fault-tolerant quantum computers scale, certifying the
+                    accuracy of computations performed with encoded logical
+                    qubits will soon become classically intractable. This
+                    creates a critical need for scalable, device-independent
+                    certification methods. In this work, we introduce logical
+                    accreditation, a framework for efficiently certifying the
+                    correctness of quantum computations performed on logical
+                    qubits. Our protocol is robust against general noise models,
+                    far beyond those typically considered in performance
+                    analyses of quantum error-correcting codes. Through
+                    numerical simulations, we demonstrate that logical
+                    accreditation can scalably certify quantum advantage
+                    experiments and indicate the crossover point where encoded
+                    computations begin to outperform physical computations. The
+                    framework also enables evaluation of whether logical error
+                    rates are sufficiently low that error mitigation can be
+                    efficiently performed, extends entropy benchmarking to the
+                    regime of fault-tolerant computation, and upper bounds the
+                    infidelity of the logical output state of a computation.
+                    Underlying the framework is a novel randomised compilation
+                    scheme that converts arbitrary logical circuit noise into
+                    stochastic Pauli noise. This scheme includes a method for
+                    twirling non-transversal logical gates beyond the standard
+                    <i>T</i> gate, resolving an open problem posed by [Piveteau
+                    et al. PRL 127, 200505 (2021)]. By bridging fault-tolerant
+                    computation and computational certification, logical
+                    accreditation offers a scalable, practical means of
+                    certifying the accuracy of quantum computations performed
+                    using encoded logical qubits.
+                  </p>
+                  <a href="https://arxiv.org/abs/2508.05523v3"
+                    >Abstract on arXiv · 2508.05523v3</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">
+              PRX Quantum<br /><a href="https://qec25.yalepages.org/index.html"
+                >QEC25 contributed talk</a
+              >
+            </div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Jun 2026</span>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2601.05161"
+                  >Quantum Elastic Network Models and their Application to
+                  Graphene</a
+                >
+              </h3>
+              <p class="paper-authors">
+                I. Kolotouros, <strong>A. Sireesh</strong>, S. Ferguson, S.
+                Thrasher, P. Wallden and J. Michel
+              </p>
+              <p class="paper-description">
+                We apply a quantum algorithm for simulating coupled oscillators to
+                materials with translational symmetry. For graphene, we show how
+                to estimate heat flow across a sheet and measure how it ripples
+                out of plane.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Quantum Elastic Network Models and their Application to
+                    Graphene</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    Molecular dynamics simulations are a central computational
+                    methodology in materials design for relating atomic
+                    composition to mechanical properties. However, simulating
+                    materials with atomic-level resolution on a macroscopic
+                    scale is infeasible on current classical hardware, even when
+                    using the simplest elastic network models (ENMs) that
+                    represent molecular vibrations as a network of coupled
+                    oscillators. To address this issue, we introduce Quantum
+                    Elastic Network Models (QENMs) and utilize the quantum
+                    algorithm of Babbush et al. (PRX, 2023), which offers an
+                    exponential advantage when simulating systems of coupled
+                    oscillators. Here, we extend their algorithm in 2D systems
+                    and demonstrate how our method enables the efficient
+                    simulation of planar materials. As an example, we apply our
+                    algorithm to the task of simulating a 2D graphene sheet. We
+                    analyze the complexity for initial-state preparation,
+                    Hamiltonian simulation, and measurement of this material,
+                    and provide two real-world applications: heat transfer and
+                    the out-of-plane rippling effect. We estimate that an
+                    atomistic simulation of a graphene sheet on the centimeter
+                    scale, classically requiring hundreds of petabytes of memory
+                    and prohibitive runtimes, could be encoded and simulated
+                    with as few as ∼160 logical qubits.
+                  </p>
+                  <a href="https://arxiv.org/abs/2601.05161v2"
+                    >Abstract on arXiv · 2601.05161v2</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">
+              arXiv preprint<br />Revised June 2026<br />
+              <a href="https://www.xprize.org/teams/13275-q-ctrl-uoe"
+                >XPRIZE Quantum Applications semifinalist team</a
+              >
+            </div>
+          </article>
+          <article class="idx-row">
+            <time class="idx-date" datetime="2025-08">Aug 2025</time>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1088/2058-9565/adfc07"
+                  >Disentangling quantum autoencoder</a
+                >
+              </h3>
+              <p class="paper-authors">
+                <strong>A. Sireesh</strong>, A. Alhajri, M. S. Kim and T. Haug
+              </p>
+              <p class="paper-description">
+                We study how to disentangle quantum states using a quantum
+                autoencoder. With this encoding, we need exponentially fewer
+                copies to transmit an entangled state over a qubit erasure
+                channel than we would need to send it unencoded.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Disentangling quantum autoencoder</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    Entangled quantum states are highly sensitive to noise,
+                    which makes it difficult to transfer them over noisy quantum
+                    channels or to store them in quantum memory. Here, we
+                    propose the disentangling quantum autoencoder (DQAE) to
+                    encode entangled states into single-qubit product states.
+                    The DQAE provides an exponential improvement in the number
+                    of copies needed to transport entangled states across
+                    qubit-loss or leakage channels compared to unencoded states.
+                    The DQAE can be trained in an unsupervised manner from
+                    entangled quantum data. For general states, we train via
+                    variational quantum algorithms based on gradient descent
+                    with purity-based cost functions, while stabilizer states
+                    can be trained via a Metropolis algorithm. For particular
+                    classes of states, the number of training data needed to
+                    generalize is surprisingly low: For stabilizer states, DQAE
+                    generalizes by learning from a number of training data that
+                    scales linearly with the number of qubits, while only 1
+                    training sample is sufficient for states evolved with the
+                    transverse-field Ising Hamiltonian. Our work provides
+                    practical applications for enhancing near-term quantum
+                    computers.
+                  </p>
+                  <a href="https://arxiv.org/abs/2502.18580v2"
+                    >Abstract on arXiv · 2502.18580v2</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">Quantum Science and Technology</div>
+          </article>
+          <article class="idx-row">
+            <time class="idx-date" datetime="2025-06">Jun 2025</time>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2407.20167"
+                  >Measurement-based uncomputation of quantum circuits for
+                  modular arithmetic</a
+                ><sup class="credit-mark" aria-hidden="true">†</sup
+                ><span class="sr"> (authors listed alphabetically)</span>
+              </h3>
+              <p class="paper-authors">
+                A. Luongo, A. M. Miti, V. Narasimhachar and
+                <strong>A. Sireesh</strong>
+              </p>
+              <p class="paper-description">
+                Measuring a temporary qubit can clear it more cheaply than
+                reversing the gates that computed it. We use this to reduce the
+                Toffoli count and depth of modular adders.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Measurement-based uncomputation of quantum circuits for
+                    modular arithmetic</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    Measurement-based uncomputation (MBU) is a technique used to
+                    perform probabilistic uncomputation of quantum circuits. We
+                    formalize this technique for the case of single-qubit
+                    registers, and we show applications to modular arithmetic.
+                    First, we present formal statements for several variations
+                    of quantum circuits performing non-modular addition:
+                    controlled addition, addition by a constant, and controlled
+                    addition by a constant. We do the same for subtraction and
+                    comparison circuits. This addresses gaps in the current
+                    literature, where some of these variants were previously
+                    unexplored. Then, we shift our attention to modular
+                    arithmetic, where again we present formal statements for
+                    modular addition, controlled modular addition, modular
+                    addition by a constant, and controlled modular addition by a
+                    constant, using different kinds of plain adders and
+                    combinations thereof. We introduce and prove a "MBU lemma"
+                    in the context of single-qubit registers, which we apply to
+                    all aforementioned modular arithmetic circuits. Using MBU,
+                    we reduce the Toffoli count and depth by 10% to 15% for
+                    modular adders based on the architecture of [VBE96], and by
+                    almost 25% for modular adders based on the architecture of
+                    [Bea02]. Our results have the potential to improve other
+                    circuits for modular arithmetic, such as modular
+                    multiplication and modular exponentiation, and can find
+                    applications in quantum cryptanalysis.
+                  </p>
+                  <a href="https://arxiv.org/abs/2407.20167v1"
+                    >Abstract on arXiv · 2407.20167v1</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">DAC 2025</div>
+          </article>
+          <article class="idx-row">
+            <time class="idx-date" datetime="2025-06">Jun 2025</time>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2502.17325"
+                  >Optimized circuits for windowed modular arithmetic with
+                  applications to quantum attacks against RSA</a
+                ><sup class="credit-mark" aria-hidden="true">†</sup
+                ><span class="sr"> (authors listed alphabetically)</span>
+              </h3>
+              <p class="paper-authors">
+                A. Luongo, V. Narasimhachar and <strong>A. Sireesh</strong>
+              </p>
+              <p class="paper-description">
+                We streamline table lookups in modular exponentiation. At a
+                fixed number of physical qubits, the changes reduce the
+                estimated runtime for factoring RSA-2048 by 2–6%.
+              </p>
+              <details class="paper-abstract">
+                <summary>
+                  Abstract<span class="sr">
+                    for Optimized circuits for windowed modular arithmetic with
+                    applications to quantum attacks against RSA</span
+                  >
+                </summary>
+                <div class="abstract-copy">
+                  <p>
+                    Windowed arithmetic [Gidney, 2019] is a technique for
+                    reducing the cost of quantum arithmetic circuits with
+                    space–time tradeoffs using memory queries to precomputed
+                    tables. It can reduce the asymptotic cost of modular
+                    exponentiation from <i>O</i>(<i>n</i><sup>3</sup>) to
+                    <i>O</i>(<i>n</i><sup>3</sup>/log<sup>2</sup> <i>n</i>)
+                    operations, resulting in the current state-of-the-art
+                    compilations of quantum attacks against modern cryptography.
+                    In this work we introduce four optimizations to windowed
+                    modular exponentiation. We (1) show how the cost of
+                    unlookups can be reduced by 66% asymptotically in the number
+                    of bits, (2) illustrate how certain addresses can be
+                    bypassed, reducing both circuit depth and the overall lookup
+                    cost, (3) demonstrate that multiple lookup–addition
+                    operations can be merged into a single, larger lookup at the
+                    start of the modular exponentiation circuit, and (4) reduce
+                    the depth of the unary conversion for unlookups. On a
+                    logical level, this leads to a 3% improvement in Toffoli
+                    count and Toffoli depth for modular exponentiation circuits
+                    relevant to cryptographic applications. This translates to
+                    some improvements on [Gidney and Ekerå, 2021]'s factoring
+                    algorithm: for a given number of physical qubits, our
+                    improvements show a reduction in the expected runtime from
+                    2% to 6% for factoring RSA-2048 integers.
+                  </p>
+                  <a href="https://arxiv.org/abs/2502.17325v1"
+                    >Abstract on arXiv · 2502.17325v1</a
+                  >
+                </div>
+              </details>
+            </div>
+            <div class="idx-venue">DAC 2025</div>
+          </article>
+        </section>
+        <section
+          id="software"
+          class="cv-panel"
+          aria-labelledby="label-software"
+        >
+          <h2 class="panel-name" id="label-software">Code</h2>
+          <article class="idx-row">
+            <span class="idx-date">Python</span>
+            <div>
+              <h3>
+                <a href="https://github.com/qec-codes/QuantumThreatTracker"
+                  >Quantum Threat Tracker</a
+                >
+              </h3>
+              <p>
+                I developed this package to estimate how many qubits and how
+                much time a fault-tolerant quantum computer would need to break
+                RSA or elliptic-curve cryptography. Users can vary the hardware
+                assumptions and compare the estimates.
+              </p>
+            </div>
+            <div class="idx-venue">
+              <a href="https://qec-codes.github.io/QuantumThreatTracker/"
+                >Documentation</a
+              >
+            </div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Python</span>
+            <div>
+              <h3>
+                <a href="https://github.com/AdithyaSireesh/logicalaccreditation"
+                  >Logical accreditation</a
+                >
+              </h3>
+              <p>
+                Notebooks for our work on certifying computations with encoded
+                qubits. The simulations vary physical error rates and circuit
+                depths and compare measured errors with the protocol’s bounds.
+              </p>
+            </div>
+            <div class="idx-venue">
+              <a href="https://doi.org/10.1103/7pj4-gcbq">Journal paper</a>
+            </div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Research code</span>
+            <div>
+              <h3>
+                <a href="https://github.com/AdithyaSireesh/mbu-arithmetic"
+                  >Measurement-based uncomputation</a
+                >
+              </h3>
+              <p>
+                Companion code for our DAC paper on using measurements to clear
+                temporary registers and reduce the cost of modular arithmetic.
+              </p>
+            </div>
+            <div class="idx-venue">
+              <a href="https://arxiv.org/abs/2407.20167">Paper</a>
+            </div>
+          </article>
+        </section>
+        <section
+          id="positions"
+          class="cv-panel"
+          aria-labelledby="label-positions"
+        >
+          <h2 class="panel-name" id="label-positions">Positions</h2>
+          <article class="idx-row">
+            <span class="idx-date">Jul–Nov 2026</span>
+            <div>
+              <h3>Venture Fellow</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/amadeus.png" width="28" height="28" alt="" />
+                <span>Amadeus Capital Partners</span>
+              </div>
+              <p>
+                I mapped the quantum software industry, from control systems and
+                error correction to compilers. I studied which technical
+                problems could support independent software companies.
+              </p>
+            </div>
+            <div class="idx-venue">Part-time</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">2025–2026</span>
+            <div>
+              <h3>Research Assistant · SFQ pre-decoding</h3>
+              <div class="position-employer">
+                <img class="qsl-mark" src="assets/cv/employers/qsl.png" width="64" height="28" alt="" />
+                <span>Quantum Software Lab, University of Edinburgh</span>
+              </div>
+              <p>
+                I worked on hardware-accelerated pre-decoding for quantum
+                error correction.
+              </p>
+            </div>
+            <div class="idx-venue">Part-time<br />Edinburgh</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Nov 2024 – May 2025</span>
+            <div>
+              <h3>
+                Research Assistant ·
+                <a href="https://github.com/qec-codes/QuantumThreatTracker"
+                  >Quantum Threat Tracker</a
+                >
+              </h3>
+              <div class="position-employer">
+                <img class="qsl-mark" src="assets/cv/employers/qsl.png" width="64" height="28" alt="" />
+                <span>Quantum Software Lab, University of Edinburgh</span>
+              </div>
+              <p>
+                Alongside my PhD, I developed an open-source tool to estimate
+                the quantum resources needed to break RSA and elliptic-curve
+                cryptography. The <i>Network Security in a Quantum Future</i>
+                consortium secured Beta funding to develop the tracker and a
+                companion risk-management tool.
+              </p>
+            </div>
+            <div class="idx-venue">Part-time<br />Edinburgh</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Sep 2023 – Oct 2024</span>
+            <div>
+              <h3>Research Assistant · AutoQT</h3>
+              <div class="position-employer">
+                <img class="qsl-mark" src="assets/cv/employers/qsl.png" width="64" height="28" alt="" />
+                <span>Quantum Software Lab, University of Edinburgh</span>
+              </div>
+              <p>
+                Through the Autonomous Quantum Technologies (AutoQT) grant, I
+                worked on methods for verifying BQP computations.
+              </p>
+            </div>
+            <div class="idx-venue">Full-time<br />Edinburgh</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Oct 2022 – Sep 2023</span>
+            <div>
+              <h3>Quantum Computing Researcher</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/inveriant.png" width="28" height="28" alt="" />
+                <span>Inveriant</span>
+              </div>
+              <p>
+                I estimated the cost of fault-tolerant quantum algorithms for
+                cryptanalysis and worked on cheaper arithmetic subroutines for
+                those algorithms.
+              </p>
+            </div>
+            <div class="idx-venue">Singapore-based team<br />Remote</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Sep 2020 – Sep 2021</span>
+            <div>
+              <h3>Software Development Engineer</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/prime-video.png" width="28" height="28" alt="" />
+                <span>Amazon Prime Video</span>
+              </div>
+              <p>
+                I built internal testing and automation tools and improved the
+                workflows engineers used to integrate Prime Video with partner
+                devices.
+              </p>
+            </div>
+            <div class="idx-venue">London</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Jul–Sep 2019</span>
+            <div>
+              <h3>Software Development Engineer Intern</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/prime-video.png" width="28" height="28" alt="" />
+                <span>Amazon Prime Video</span>
+              </div>
+              <p>
+                I built a serverless data lake for Prime Video analytics and
+                automated dashboards for tracking customer engagement.
+              </p>
+            </div>
+            <div class="idx-venue">London</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Jun–Sep 2018</span>
+            <div>
+              <h3>Machine Learning Intern</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/algosurg.png" width="28" height="28" alt="" />
+                <span>AlgoSurg</span>
+              </div>
+              <p>
+                I used statistical shape models to help segment the femur in
+                knee CT scans.
+              </p>
+            </div>
+            <div class="idx-venue">Mumbai</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">Oct 2017 – Jun 2018</span>
+            <div>
+              <h3>Software Developer</h3>
+              <div class="position-employer">
+                <img src="assets/cv/employers/hyped.png" width="28" height="28" alt="" />
+                <span>HYPED</span>
+              </div>
+              <p>
+                On the university Hyperloop team, I worked on estimating the
+                pod’s orientation from proximity sensors and contributed to the
+                team’s C++ maths libraries.
+              </p>
+            </div>
+            <div class="idx-venue">Edinburgh</div>
+          </article>
+        </section>
+        <section id="service" class="cv-panel" aria-labelledby="label-service">
+          <h2 class="panel-name" id="label-service">Misc</h2>
+          <div class="bio-section">
+            <h3>Peer review</h3>
+            <p>
+              I’ve reviewed or subreviewed for <i>Quantum</i>, ASIACRYPT and
+              the <i>International Journal of Quantum Information</i> (IJQI).
+            </p>
+          </div>
+          <div class="bio-section">
+            <h3>Reading group</h3>
+            <p>
+              As a research assistant at Edinburgh’s Quantum Software Lab, I
+              started the lab’s quantum error correction reading group.
+            </p>
+          </div>
+        </section>
+        <section id="updates" class="cv-panel" aria-labelledby="label-updates">
+          <h2 class="panel-name" id="label-updates">Updates</h2>
+          <article class="idx-row">
+            <span class="idx-date">19 Nov 2026</span>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2611.26605"
+                  >Our new arithmetic preprint is out</a
+                >
+              </h3>
+              <p>
+                David Halpenny, Petros Wallden and I posted our paper on fast,
+                in-place integer multiplication and inversion.
+              </p>
+            </div>
+            <div class="idx-venue">Preprint</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">11 Sep 2026</span>
+            <div>
+              <h3>
+                <a href="https://doi.org/10.1103/7pj4-gcbq"
+                  >Logical accreditation appeared in PRX Quantum</a
+                >
+              </h3>
+              <p>
+                Our paper gives a way to certify computations on error-corrected
+                qubits. The work was also accepted as a contributed talk at
+                QEC25.
+              </p>
+            </div>
+            <div class="idx-venue">Publication</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">31 Aug 2026</span>
+            <div>
+              <h3>
+                <a href="https://tqc-conference.org/2026/accepted-posters/"
+                  >Graphene at TQC</a
+                >
+              </h3>
+              <p>
+                Our quantum elastic network model for graphene was on the poster
+                programme in Sherbrooke.
+              </p>
+            </div>
+            <div class="idx-venue">Poster</div>
+          </article>
+          <article class="idx-row">
+            <span class="idx-date">11 Jun 2026</span>
+            <div>
+              <h3>
+                <a
+                  href="https://www.neso.energy/news/innovation-projects-secure-funding-beta-development"
+                  >Follow-on funding for the Quantum Threat Tracker project</a
+                >
+              </h3>
+              <p>
+                NESO announced Beta-phase funding for Network Security in a
+                Quantum Future. The next phase builds on our tracker and the
+                Quantum-Aware Risk Manager.
+              </p>
+            </div>
+            <div class="idx-venue">Project</div>
+          </article>
+          <article id="update-quantum-elastic-network-models" class="idx-row">
+            <span class="idx-date">11 Jan 2026</span>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2601.05161"
+                  >New graphene preprint</a
+                >
+              </h3>
+              <p>
+                We posted our paper on simulating the motion of graphene as a
+                network of coupled oscillators. A revised version followed in
+                June.
+              </p>
+            </div>
+            <div class="idx-venue">Preprint</div>
+          </article>
+          <article id="update-xprize-semifinals" class="idx-row">
+            <span class="idx-date">16 Oct 2025</span>
+            <div>
+              <h3>
+                <a
+                  href="https://informatics.ed.ac.uk/news/latest-news/quantum-software-lab-team-reaches-semi-finals-of-5m-global-quantum-competition"
+                  >Our team reached the Quantum Applications XPRIZE
+                  semifinals</a
+                >
+              </h3>
+              <p>
+                Our Edinburgh and Q-CTRL team entered its work on graphene
+                simulation.
+              </p>
+            </div>
+            <div class="idx-venue">Team news</div>
+          </article>
+          <article id="update-logical-accreditation" class="idx-row">
+            <span class="idx-date">08 Aug 2025</span>
+            <div>
+              <h3>
+                <a href="https://arxiv.org/abs/2508.05523"
+                  >Logical accreditation preprint</a
+                >
+              </h3>
+              <p>We posted the protocol ahead of QEC25 in New Haven.</p>
+            </div>
+            <div class="idx-venue">Preprint</div>
+          </article>
+          <article id="update-quantum-threat-tracker" class="idx-row">
+            <span class="idx-date">15 Mar 2025</span>
+            <div>
+              <h3>
+                <a href="https://github.com/qec-codes/QuantumThreatTracker"
+                  >Introducing Quantum Threat Tracker</a
+                >
+              </h3>
+              <p>
+                We released the open-source package for estimating quantum
+                resources for cryptanalysis.
+              </p>
+            </div>
+            <div class="idx-venue">Software</div>
+          </article>
+        </section>
+      </main>
+      <footer class="cv-footer" id="contact">
+        <h2>Contact</h2>
+        <div>
+          <a href="mailto:s1616497@ed.ac.uk">s1616497@ed.ac.uk</a
+          ><a
+            href="https://scholar.google.com/citations?user=lBNBMUMAAAAJ&amp;hl=en"
+            >Google Scholar</a
+          ><a href="https://www.linkedin.com/in/s1616497/">LinkedIn</a
+          ><a href="https://x.com/Adithya_Sireesh">Twitter / X</a
+          ><a href="https://github.com/AdithyaSireesh">GitHub</a
+          ><a
+            href="https://www.quantumsoftwarelab.com/qsl-researchers/adithya-sireesh"
+            >Lab profile</a
+          >
+        </div>
+      </footer>
+    </div>
   </body>
 </html>
