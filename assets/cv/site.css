@@ -92,9 +92,6 @@ summary:hover {
 .idx-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  color: #a13325;
-  font-weight: 600;
 }
 .idx-brand img {
   display: block;
