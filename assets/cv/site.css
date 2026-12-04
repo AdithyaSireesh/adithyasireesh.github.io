@@ -83,17 +83,26 @@ summary:hover {
 .idx-head {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 1rem;
   font-size: 0.9rem;
-}
-.idx-head {
   padding: 1.7rem 0 0.75rem;
   border-bottom: 2px solid #161617;
 }
-.idx-head span {
+.idx-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   color: #a13325;
   font-weight: 600;
+}
+.idx-brand img {
+  display: block;
+}
+.idx-actions {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.4rem);
 }
 .idx-head a {
   text-decoration: none;
@@ -411,10 +420,10 @@ summary:hover {
     grid-column: 1;
   }
 }
-@media (max-width: 374px) {
+@media (max-width: 430px) {
   .cv-nav {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, max-content);
     justify-items: start;
   }
 }
