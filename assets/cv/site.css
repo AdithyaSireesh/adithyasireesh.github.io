@@ -424,6 +424,11 @@ summary:hover {
     justify-items: start;
   }
 }
+@media (max-width: 360px) {
+  .cv-nav {
+    grid-template-columns: repeat(2, max-content);
+  }
+}
 @media print {
   .cv-nav,
   .cv-latest,
